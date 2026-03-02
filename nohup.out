@@ -1,0 +1,20 @@
+
+> game_two@0.0.0 dev
+> vite --port 5173
+
+
+  VITE v7.3.1  ready in 519 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+> game_two@0.0.0 dev
+> vite --port 5173 --host
+
+
+  VITE v7.3.1  ready in 137 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.31.193:5173/
+  ➜  press h + enter to show help
